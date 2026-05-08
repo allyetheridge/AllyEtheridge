@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Allyson | Cybersecurity Portfolio</title>
+</head>
+<body>
+    <h1>Allyson Etheridge</h1>
+
+    <h2>About Me</h2>
+    <p>
+        I am an emerging cybersecurity professional with interests in OSINT,
+        networking, digital security, and Python programming. My current
+        focus is building technical skills through coursework, hands-on
+        projects, and independent learning. I am passionate about using
+        cybersecurity to protect people, organizations, and digital systems
+        while continuing to grow my technical portfolio and professional brand.
+    </p>
+
+    <h2>Contact</h2>
+    <p>Email: contactme@aetheridgecyber.com</p>
+
+    <h2>Links</h2>
+    <ul>
+        <li><a href="https://github.com/allyetheridge">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/allyson-e-704462232">LinkedIn</a></li>
+    </ul>
+</body>
+</html>
